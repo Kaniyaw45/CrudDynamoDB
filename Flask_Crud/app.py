@@ -11,6 +11,8 @@ from pydantic import ValidationError
 from dotenv import load_dotenv
 from dynamodb_setup import create_tables
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 create_tables() 
